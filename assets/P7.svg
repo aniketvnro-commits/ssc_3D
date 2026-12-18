@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 456" width="480" height="456">
+<rect x=".9" y=".9" width="478.2" height="454.2" rx="13" fill="#fcfbf8" stroke="#d8dfd9"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#193f37">
+<path fill="#f3f1e9" d="M89 53H391V384H89Z"/>
+<g stroke="#21483e" stroke-width="7" fill="none" stroke-linejoin="round">
+<path d="M158 53H89V384H158M253 53H391V384H253"/>
+</g>
+<g fill="#dde3dd" stroke="#98a6a0">
+<path d="M254 57H387V380H327V125H254Z"/>
+<rect x="279" y="66" width="63" height="39" rx="6" fill="#fbfdfb"/>
+<rect x="284" y="70" width="53" height="31" rx="4" fill="#a2b7b3"/>
+<path d="M269 73V99M264 73V99M259 73V99" />
+<rect x="96" y="72" width="57" height="124" rx="4"/>
+<circle cx="124.5" cy="101" r="22" fill="#eff1ec"/><circle cx="124.5" cy="101" r="15.5" fill="#a0afaa"/>
+<circle cx="124.5" cy="167" r="22" fill="#eff1ec"/><circle cx="124.5" cy="167" r="15.5" fill="#a0afaa"/>
+<rect x="96" y="222" width="60" height="56" rx="5" fill="#fae5cc" stroke="#ab6037"/>
+<rect x="96" y="290" width="39" height="40" rx="3"/>
+<rect x="101" y="294" width="28" height="14" rx="2" fill="#fff"/><rect x="101" y="312" width="28" height="14" rx="2" fill="#fff"/>
+</g>
+<path d="M161.5 380V294A86 86 0 0 1 247.5 380Z" fill="#c9e8dd" opacity=".83"/>
+<path d="M161.5 294A86 86 0 0 1 247.5 380" fill="none" stroke="#387b70" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M161.5 384V294M156 302H168" stroke="#15675b" stroke-width="4.4"/>
+<circle cx="161.5" cy="384" r="4.7" fill="#0c5f54"/>
+<path d="M205.5 53V384" stroke="#126d62" stroke-width="2.2" stroke-dasharray="7 6"/>
+<g fill="#126d62" stroke="#fcfbf8" stroke-width="1.8"><circle cx="205.5" cy="53" r="5.5"/><circle cx="205.5" cy="384" r="5.5"/></g>
+<g font-size="16" font-weight="bold">
+<text x="205.5" y="33">Rear door</text>
+<text x="205.5" y="413">Kitchen entrance</text>
+</g>
+<g font-size="14">
+<text x="205.5" y="435" fill="#5d6d65">Serving area</text>
+<text x="310" y="119">Sink</text>
+<text transform="translate(352 244) rotate(-90)">Right-hand slab</text>
+<text x="126" y="255" font-size="13">Fridge</text>
+<text x="41" y="315" font-weight="bold">Rack</text><path d="M63 310H99" stroke="#59786f" stroke-width="1.4"/>
+<text x="43" y="139" font-size="13">Burners</text><path d="M70 134H104" stroke="#59786f" stroke-width="1.4"/>
+<text x="289" y="354" font-weight="bold" fill="#904924">27.5 in</text>
+<path d="M255 361V374M326 361V374M255 367H326" stroke="#a0542a" stroke-width="1.4"/>
+</g>
+</g>
+</svg>
